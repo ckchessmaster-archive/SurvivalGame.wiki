@@ -6,6 +6,7 @@
 
 ## Ticket naming scheme
 * FOUND - Foundational feature
+* BUG - Bufix
 
 ***
 
