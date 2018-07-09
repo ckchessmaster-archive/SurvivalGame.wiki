@@ -4,7 +4,7 @@ Game overview:
 * Fantasy survival game. 
 * Goal is to escape dying world.
 * Exploration
-** Gather resources
+ * Gather resources
 Expedition parties
 Find out what happened
 Dangers of exploring
