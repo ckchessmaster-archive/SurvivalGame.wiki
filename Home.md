@@ -29,6 +29,9 @@ Welcome to the SurvivalGame wiki!
 
 ## Player character:
 * Top down camera bounded to map
+
+***
+
 ## UI:
 * Top bar for info
   * Menu button
