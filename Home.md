@@ -31,10 +31,10 @@ Welcome to the SurvivalGame wiki!
 * Top down camera bounded to map
 ## UI:
 * Top bar for info
-* * Menu button
-* * Ingame datetime
-* * Resource meters
+  * Menu button
+  * Ingame datetime
+  * Resource meters
 * Bottom bar for interaction
-* * Build menu
-* * Travel map
+  * Build menu
+  * Travel map
 
