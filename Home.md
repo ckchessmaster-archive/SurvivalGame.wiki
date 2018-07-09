@@ -15,7 +15,7 @@ Game overview:
 * * Production buildings
 * * Storage
 * * Population management
-*** Different professions
+* * *Different professions
 * * * Exp ranks
 * * *People eat food
 * * Periodic events (good and bad)
