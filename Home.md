@@ -4,21 +4,21 @@ Game overview:
 * Fantasy survival game. 
 * Goal is to escape dying world.
 * Exploration
- * Gather resources
-Expedition parties
-Find out what happened
-Dangers of exploring
-Special rewards
+* * Gather resources
+* * Expedition parties
+* * Find out what happened
+* * Dangers of exploring
+* * Special rewards
 
-Base building
-Win game by building portal
-Production buildings
-Storage
-Population management
-Different professions
-Exp ranks
-People eat food
-Periodic events (good and bad)
+* Base building
+* * Win game by building portal
+* * Production buildings
+* * Storage
+* * Population management
+* * * Different professions
+* * * Exp ranks
+* * *People eat food
+* * Periodic events (good and bad)
 
 
 Player character:
