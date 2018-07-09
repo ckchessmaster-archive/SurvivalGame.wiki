@@ -7,6 +7,7 @@
 ## Ticket naming scheme
 * FOUND - Foundational feature
 * BUG - Bugfix
+* GAME - Gameplay feature
 
 ***
 
