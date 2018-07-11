@@ -16,3 +16,6 @@
     * At least 3 exp levels
     * At least 3 professions
     * People consume food
+* Other:
+  * Basic volume control
+  * Basic graphic options
