@@ -8,6 +8,7 @@
 * FOUND - Foundational feature
 * BUG - Bugfix
 * GAME - Gameplay feature
+* TECH - Technical feature
 
 ***
 
