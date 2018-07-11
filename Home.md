@@ -12,6 +12,7 @@ Welcome to the SurvivalGame wiki!
 * Find out what happened
 * Dangers of exploring
 * Special rewards
+* Interactive choices, group abilities can affect possible choices.
 
 ***
 
